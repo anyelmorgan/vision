@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Opti Visión</string>
+    <string name="app_slogan">Tu solución integral para tu vista</string>
+    <string name="nav_home">Inicio</string>
+    <string name="nav_jobs">Trabajos</string>
+    <string name="nav_inventory">Inventario</string>
+    <string name="nav_settings">Ajustes</string>
+    <string name="cd_logo">Logotipo de Opti Visión</string>
+    <string name="cd_glasses">Icono de gafas</string>
+    <string name="cd_back">Volver</string>
+</resources>
