@@ -17,6 +17,12 @@ jobs:
         java-version: '17'
         distribution: 'temurin'
         
+    - name: Generate debug.keystore
+      run: |
+        mkdir -p "$HOME/.android"
+        keytool -genkey -v -keystore "$HOME/.android/debug.keystore" -storepass android -alias androiddebugkey -keypass android -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=Android Debug,O=Android,C=US"
+        cp "$HOME/.android/debug.keystore" ./debug.keystore
+        
     - name: Grant execute permission for gradlew
       run: chmod +x gradlew
       
